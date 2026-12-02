@@ -36,6 +36,8 @@ Learn the full penetration testing workflow and responsibly exploit vulnerabilit
 | **Attacker IP** | 192.168.93.128 |
 | **Network** | NAT Network (VirtualBox) |
 
+> **Addressing note:** This task uses a separate VirtualBox NAT Network from the Host-Only setup documented in Tasks 1–3. Its attacker and target addresses (`192.168.93.128` and `192.168.93.129`) are specific to this Task 4 network; the earlier `192.168.56.x` addresses should not be used for these commands.
+
 ---
 
 ## ✅ Activities Completed

@@ -128,7 +128,7 @@ OS detected: Linux 2.6.x
 - 📄 **Task Cheatsheet:** [task2-cheatsheet.md](./task2-cheatsheet.md)
 - 📂 **Task Scan Report:** [task2-nmap-report.txt](./task2-nmap-report.txt)
 - 📁 **Main Repo:** [apexplanet-cybersecurity-internship](https://github.com/manivelx/apexplanet-cybersecurity-internship)
-- 🌐 **Portfolio:** [manivel-cyber-ai.github.io](https://manivelx.github.io)
+- 🌐 **Portfolio:** [manivelx.github.io](https://manivelx.github.io)
 - 💼 **LinkedIn:** [linkedin.com/in/manivelr](https://www.linkedin.com/in/manivelr/)
 
 ---

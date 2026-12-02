@@ -1,14 +1,14 @@
 <h1 align="center">ApexPlanet Cybersecurity Internship</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=KALI-LINUX%20%20%C2%B7%20%20NMAP%20%20%C2%B7%20%20BURP-SUITE%20%20%C2%B7%20%20METASPLOIT" alt="kali-linux, nmap, burp-suite, metasploit" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=900&lines=KALI-LINUX%20%20%C2%B7%20%20NMAP%20%20%C2%B7%20%20WIRESHARK%20%20%C2%B7%20%20BURP-SUITE" alt="KALI-LINUX, NMAP, WIRESHARK, BURP-SUITE" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&labelColor=E53935" alt="kali-linux" />
-  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=E53935" alt="nmap" />
-  <img src="https://img.shields.io/badge/BURP-SUITE-171717?style=for-the-badge&labelColor=E53935" alt="burp-suite" />
-  <img src="https://img.shields.io/badge/METASPLOIT-171717?style=for-the-badge&labelColor=E53935" alt="metasploit" />
+  <img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&labelColor=F97316" alt="KALI LINUX" />
+  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=F97316" alt="NMAP" />
+  <img src="https://img.shields.io/badge/WIRESHARK-171717?style=for-the-badge&labelColor=F97316" alt="WIRESHARK" />
+  <img src="https://img.shields.io/badge/BURP-SUITE-171717?style=for-the-badge&labelColor=F97316" alt="BURP SUITE" />
 </p>
 
 <p align="center">

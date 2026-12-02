@@ -1,9 +1,14 @@
-# 🛡️ ApexPlanet Cybersecurity & Ethical Hacking Internship
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=ApexPlanet%20Cybersecurity%20Internship&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=INTERNSHIP%20PORTFOLIO%20%C2%B7%20HANDS-ON%20SECURITY%20LABS&descAlignY=70&descSize=14" alt="ApexPlanet Cybersecurity Internship — INTERNSHIP PORTFOLIO · HANDS-ON SECURITY LABS" width="100%" />
+</p>
 
-![Internship](https://img.shields.io/badge/Internship-ApexPlanet%20Software-blue)
-![Duration](https://img.shields.io/badge/Duration-60%20Days-green)
-![Domain](https://img.shields.io/badge/Domain-Cybersecurity%20%26%20Ethical%20Hacking-red)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
+  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
+  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+</p>
+
+---
 
 > 60-day AICTE-recognized cybersecurity and ethical hacking internship by ApexPlanet Software Pvt. Ltd.
 > Completed by Manivel R | B.E. CSE (AI & ML) | Anna University, Tiruchirappalli | 2026

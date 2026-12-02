@@ -1,21 +1,11 @@
-<p align="center">
-  <img src="./readme-banner.svg" alt="ApexPlanet · Security Internship — 60-DAY PRACTICAL CYBERSECURITY · FIVE COMPLETED TASKS" width="100%" />
-</p>
+# 🛡️ ApexPlanet Cybersecurity & Ethical Hacking Internship
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Kali_Linux-171717?style=for-the-badge&labelColor=F97316" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Nmap-171717?style=for-the-badge&labelColor=F97316" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Wireshark-171717?style=for-the-badge&labelColor=F97316" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Burp_Suite-171717?style=for-the-badge&labelColor=F97316" alt="Burp Suite" />
-</p>
+![Internship](https://img.shields.io/badge/Internship-ApexPlanet%20Software-blue)
+![Duration](https://img.shields.io/badge/Duration-60%20Days-green)
+![Domain](https://img.shields.io/badge/Domain-Cybersecurity%20%26%20Ethical%20Hacking-red)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-<p align="center">
-  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
-</p>
-
----
-
-60-day AICTE-recognized cybersecurity and ethical hacking internship by ApexPlanet Software Pvt. Ltd.
+> 60-day AICTE-recognized cybersecurity and ethical hacking internship by ApexPlanet Software Pvt. Ltd.
 > Completed by Manivel R | B.E. CSE (AI & ML) | Anna University, Tiruchirappalli | 2026
 
 ---

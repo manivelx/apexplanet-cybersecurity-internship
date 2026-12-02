@@ -46,6 +46,20 @@
 
 ---
 
+## 🧪 Lab network changes across tasks
+
+The private lab subnet changes between the task environments; the IP addresses below are task-specific and are not expected to remain identical throughout the internship.
+
+| Tasks | VirtualBox network | Documented addressing |
+|---|---|---|
+| Tasks 1–3 | Host-Only Adapter | Task 1 describes the `192.168.56.x` network; Tasks 2–3 document Metasploitable2 at `192.168.56.101`. |
+| Task 4 | NAT Network | Kali attacker: `192.168.93.128`; Metasploitable2 target: `192.168.93.129`. |
+| Task 5 | Isolated VirtualBox lab network | The Task 5 README does not publish a fixed IP address. Refer to its report and network diagram for the capstone topology. |
+
+Task 4's `192.168.93.0/24` addressing reflects a separate NAT Network configuration, not an error in the earlier Host-Only task records. Use the target address documented for the relevant task when following its commands.
+
+---
+
 ## 📁 Repository Structure
 
 ```text

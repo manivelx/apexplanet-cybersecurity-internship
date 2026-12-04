@@ -224,4 +224,4 @@ iptables-restore < /etc/iptables/rules.v4
 
 ---
 
-*Cheatsheet by Manivel R | ApexPlanet Internship 2026 | github.com/manivel-cyber-ai*
+*Cheatsheet by Manivel R | ApexPlanet Internship 2026 | github.com/manivelx*
